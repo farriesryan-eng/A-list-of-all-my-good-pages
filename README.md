@@ -2,8 +2,9 @@
 
 - # INCLUDES:
   
- - Eaglecraft 1.8x mobile offline edition.
+ - Eaglercraft 1.8x mobile offline edition.
  - Eaglercraft 26.2 mobile.
  - Bedwars 2D mobile(with hosting).
    
 - # LINKS:
+ https://farriesryan-eng.github.io/Eaglercraft-1.8x-mobile/ - Eaglercraft 1.8x mobile offline edition.
