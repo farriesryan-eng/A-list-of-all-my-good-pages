@@ -1,5 +1,9 @@
-# A list of all my good Gihub game pages
-inludes: 
- - Minecraft 1.8x mobile
- - Bedwars 2D (with hosting)
- - 
+# A list of all my good Gihub game pages.
+
+- # INCLUDES:
+  
+ - Eaglecraft 1.8x mobile offline edition.
+ - Eaglercraft 26.2 mobile.
+ - Bedwars 2D mobile(with hosting).
+   
+- # LINKS:
